@@ -1,0 +1,13 @@
+{
+  "user": "vaibhavdabas16",
+  "exclude": [],
+  "descriptions": {
+    "TIGER-AI-Lab/ClawBench": "Benchmark for browser AI agents, from Waterloo",
+    "lance-format/lance": "Open lakehouse format for multimodal AI",
+    "RunanywhereAI/runanywhere-sdks": "SDKs for running AI models on-device",
+    "fosrl/pangolin": "Self-hosted secure access to apps and infrastructure",
+    "firecrawl/anydoc": "Converts Office, PDF and EPUB documents to clean Markdown",
+    "ksedgwic/clboss": "Automated manager for Core Lightning nodes",
+    "BerriAI/litellm": "AI gateway and SDK that calls 100+ LLM APIs in one format"
+  }
+}
