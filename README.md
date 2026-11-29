@@ -45,6 +45,9 @@ Some merged work:
 - [ClawBench#316](https://github.com/TIGER-AI-Lab/ClawBench/pull/316): a host-side deadline on container waits, so one stuck run can't stall an overnight batch
 - [ClawBench#314](https://github.com/TIGER-AI-Lab/ClawBench/pull/314): a bad `--judge` model no longer throws away a completed run
 - [ClawBench#347](https://github.com/TIGER-AI-Lab/ClawBench/pull/347): each run records the code, corpus and agent revisions it used, so results can be reproduced
+- [ClawBench#339](https://github.com/TIGER-AI-Lab/ClawBench/pull/339): importing the runner no longer exits the interpreter on a host without Docker or Podman; the engine is resolved when a container is actually needed
+- [clboss#396](https://github.com/ksedgwic/clboss/pull/396) (in the v0.17.4 integration branch): a channel listing taken before a close no longer reports a false channel creation
+- [clboss#397](https://github.com/ksedgwic/clboss/pull/397) (in the v0.17.4 integration branch): waiting channel candidates are investigated concurrently, so one slow case no longer delays the others and an error in one no longer drops the rest
 
 ## Achievements
 
