@@ -9,5 +9,30 @@
     "firecrawl/anydoc": "Converts Office, PDF and EPUB documents to clean Markdown",
     "ksedgwic/clboss": "Automated manager for Core Lightning nodes",
     "BerriAI/litellm": "AI gateway and SDK that calls 100+ LLM APIs in one format"
-  }
+  },
+  "summaries": {
+    "lance-format/lance#11379": "a commit that has already started is no longer cancelled when `retry_timeout` expires",
+    "lance-format/lance#11250": "segment-scoped vector search keeps the cached no-filter fast path, and checks partition coverage without copying row sets",
+    "lance-format/lance#11232": "a public `disable_transaction_file` write option that saves one object write per commit, without losing large transactions",
+    "TIGER-AI-Lab/ClawBench#316": "a host-side deadline on container waits, so one stuck run can't stall an overnight batch",
+    "TIGER-AI-Lab/ClawBench#314": "a bad `--judge` model no longer throws away a completed run",
+    "TIGER-AI-Lab/ClawBench#347": "each run records the code, corpus and agent revisions it used, so results can be reproduced",
+    "TIGER-AI-Lab/ClawBench#339": "importing the runner no longer exits the interpreter on a host without Docker or Podman; the engine is resolved when a container is actually needed",
+    "ksedgwic/clboss#396": "a channel listing taken before a close no longer reports a false channel creation",
+    "ksedgwic/clboss#397": "waiting channel candidates are investigated concurrently, so one slow case no longer delays the others and an error in one no longer drops the rest",
+    "TIGER-AI-Lab/ClawBench#341": "the Harbor docs pin the current `harbor==0.22.0` instead of a release six versions old, and the pin is checkable",
+    "TIGER-AI-Lab/ClawBench#334": "claw-eval tasks use the standard `<task>/task.json` layout",
+    "TIGER-AI-Lab/ClawBench#328": "`eval/scoring.md` is the single source for how runs are scored"
+  },
+  "pending": {
+    "ksedgwic/clboss#396": {
+      "note": "in the v0.17.4 integration branch",
+      "since": "2026-11-27"
+    },
+    "ksedgwic/clboss#397": {
+      "note": "in the v0.17.4 integration branch",
+      "since": "2026-11-28"
+    }
+  },
+  "hide": []
 }

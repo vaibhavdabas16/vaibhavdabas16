@@ -1,8 +1,13 @@
-"""Rewrite the open-source table in README.md from the user's pull requests.
+"""Rewrite the open-source sections of README.md from the user's pull requests.
 
 Finds every pull request the user opened in a public repository they don't
-own, counts merged and open ones per repository, and replaces the text
-between the OSS-TABLE markers. Run by .github/workflows/update-oss.yml.
+own, then rewrites two sections:
+
+- between the OSS-TABLE markers, merged and open counts per repository;
+- between the MERGED-LIST markers, one line per merged pull request, newest
+  first, using the summary from oss.json or else the pull request's title.
+
+Run daily by .github/workflows/update-oss.yml.
 """
 
 import json
@@ -15,10 +20,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
-CONFIG = json.loads((Path(__file__).with_name("oss.json")).read_text(encoding="utf-8"))
+CONFIG = json.loads(Path(__file__).with_name("oss.json").read_text(encoding="utf-8"))
 USER = CONFIG["user"]
-START, END = "<!-- OSS-TABLE:START -->", "<!-- OSS-TABLE:END -->"
+TABLE_MARKERS = ("<!-- OSS-TABLE:START -->", "<!-- OSS-TABLE:END -->")
+LIST_MARKERS = ("<!-- MERGED-LIST:START -->", "<!-- MERGED-LIST:END -->")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
+
+# "fix(runner): ", "feat!: " and similar conventional-commit prefixes.
+PREFIX = re.compile(r"^[a-z]+(\([^)]*\))?!?:\s*")
 
 
 def api(url):
@@ -49,6 +58,26 @@ def search_prs():
     return items
 
 
+def repo_of(item):
+    return item["repository_url"].split("/repos/", 1)[1]
+
+
+def merged_at(item):
+    return (item.get("pull_request") or {}).get("merged_at")
+
+
+def public_repos(repos):
+    """Repository metadata for the public, non-excluded repos in `repos`."""
+    info = {}
+    for repo in sorted(repos):
+        if repo in CONFIG.get("exclude", []):
+            continue
+        data, _ = api(f"https://api.github.com/repos/{repo}")
+        if not data.get("private"):
+            info[repo] = data
+    return info
+
+
 def short(description, limit=90):
     """First sentence of a repository description, capped at `limit` characters."""
     text = (description or "").strip().split(". ")[0].rstrip(".")
@@ -60,26 +89,23 @@ def pr_list_url(repo, extra):
     return f"https://github.com/{repo}/pulls?q={q}"
 
 
-def build_table():
+def build_table(prs, repo_info):
     counts = {}
-    for item in search_prs():
-        repo = item["repository_url"].split("/repos/", 1)[1]
-        merged = bool(item.get("pull_request", {}).get("merged_at"))
-        entry = counts.setdefault(repo, {"merged": 0, "open": 0})
-        if merged:
+    for item in prs:
+        entry = counts.setdefault(repo_of(item), {"merged": 0, "open": 0})
+        if merged_at(item):
             entry["merged"] += 1
         elif item["state"] == "open":
             entry["open"] += 1
 
     rows = []
     for repo, entry in counts.items():
-        if repo in CONFIG["exclude"] or not (entry["merged"] or entry["open"]):
+        if not (entry["merged"] or entry["open"]):
             continue
-        info, _ = api(f"https://api.github.com/repos/{repo}")
-        if info.get("private"):
-            continue
-        description = CONFIG["descriptions"].get(repo) or short(info.get("description"))
-        rows.append((repo, description.replace("|", "\|").strip(), entry))
+        description = CONFIG["descriptions"].get(repo) or short(
+            repo_info[repo].get("description")
+        )
+        rows.append((repo, description.replace("|", "\\|").strip(), entry))
 
     rows.sort(key=lambda row: (-row[2]["merged"], -row[2]["open"], row[0].lower()))
 
@@ -96,13 +122,59 @@ def build_table():
     return "\n".join(lines)
 
 
+def summary(key, item):
+    text = CONFIG.get("summaries", {}).get(key)
+    if text:
+        return text
+    title = PREFIX.sub("", item["title"].strip())
+    # Titles are plain text; keep `<task>`-style words from parsing as HTML.
+    title = title.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    # Lower-case a leading capital ("Add x" -> "add x") but keep acronyms.
+    return title[:1].lower() + title[1:] if title[1:2].islower() else title
+
+
+def build_list(prs):
+    """One line per merged pull request, plus `pending` ones, newest first."""
+    hidden = set(CONFIG.get("hide", []))
+    pending = CONFIG.get("pending", {})
+    entries = []
+    for item in prs:
+        repo = repo_of(item)
+        key = f"{repo}#{item['number']}"
+        if key in hidden:
+            continue
+        date = merged_at(item)
+        note = ""
+        if not date:
+            if key not in pending or item["state"] != "open":
+                continue
+            # Accepted on a branch other than the default (an integration
+            # branch, say): listed with its note until the default takes it.
+            date = pending[key].get("since", "")
+            note = f" ({pending[key]['note']})"
+        name = repo.split("/", 1)[1]
+        line = f"- [{name}#{item['number']}]({item['html_url']}){note}: {summary(key, item)}"
+        entries.append((date, line))
+    entries.sort(key=lambda entry: entry[0], reverse=True)
+    return "\n".join(line for _, line in entries)
+
+
+def replace_between(text, markers, body):
+    start, end = markers
+    if start not in text or end not in text:
+        sys.exit(f"README.md is missing the {start} / {end} markers")
+    before, rest = text.split(start, 1)
+    _, after = rest.split(end, 1)
+    return f"{before}{start}\n{body}\n{end}{after}"
+
+
 def main():
     text = README.read_text(encoding="utf-8")
-    if START not in text or END not in text:
-        sys.exit(f"README.md is missing the {START} / {END} markers")
-    before, rest = text.split(START, 1)
-    _, after = rest.split(END, 1)
-    updated = f"{before}{START}\n{build_table()}\n{END}{after}"
+    prs = search_prs()
+    repo_info = public_repos({repo_of(item) for item in prs})
+    prs = [item for item in prs if repo_of(item) in repo_info]
+    updated = replace_between(text, TABLE_MARKERS, build_table(prs, repo_info))
+    updated = replace_between(updated, LIST_MARKERS, build_list(prs))
     if updated != text:
         README.write_text(updated, encoding="utf-8", newline="\n")
         print("README.md updated")

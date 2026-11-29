@@ -42,15 +42,20 @@ I fix bugs and build features in open-source infrastructure, mostly tooling for 
 
 Some merged work:
 
-- [lance#11379](https://github.com/lance-format/lance/pull/11379): a commit that has already started is no longer cancelled when `retry_timeout` expires
-- [lance#11250](https://github.com/lance-format/lance/pull/11250): segment-scoped vector search keeps the cached no-filter fast path, and checks partition coverage without copying row sets
+<!-- MERGED-LIST:START -->
+- [clboss#397](https://github.com/ksedgwic/clboss/pull/397) (in the v0.17.4 integration branch): waiting channel candidates are investigated concurrently, so one slow case no longer delays the others and an error in one no longer drops the rest
+- [clboss#396](https://github.com/ksedgwic/clboss/pull/396) (in the v0.17.4 integration branch): a channel listing taken before a close no longer reports a false channel creation
 - [lance#11232](https://github.com/lance-format/lance/pull/11232): a public `disable_transaction_file` write option that saves one object write per commit, without losing large transactions
-- [ClawBench#316](https://github.com/TIGER-AI-Lab/ClawBench/pull/316): a host-side deadline on container waits, so one stuck run can't stall an overnight batch
-- [ClawBench#314](https://github.com/TIGER-AI-Lab/ClawBench/pull/314): a bad `--judge` model no longer throws away a completed run
+- [lance#11250](https://github.com/lance-format/lance/pull/11250): segment-scoped vector search keeps the cached no-filter fast path, and checks partition coverage without copying row sets
+- [lance#11379](https://github.com/lance-format/lance/pull/11379): a commit that has already started is no longer cancelled when `retry_timeout` expires
 - [ClawBench#347](https://github.com/TIGER-AI-Lab/ClawBench/pull/347): each run records the code, corpus and agent revisions it used, so results can be reproduced
 - [ClawBench#339](https://github.com/TIGER-AI-Lab/ClawBench/pull/339): importing the runner no longer exits the interpreter on a host without Docker or Podman; the engine is resolved when a container is actually needed
-- [clboss#396](https://github.com/ksedgwic/clboss/pull/396) (in the v0.17.4 integration branch): a channel listing taken before a close no longer reports a false channel creation
-- [clboss#397](https://github.com/ksedgwic/clboss/pull/397) (in the v0.17.4 integration branch): waiting channel candidates are investigated concurrently, so one slow case no longer delays the others and an error in one no longer drops the rest
+- [ClawBench#316](https://github.com/TIGER-AI-Lab/ClawBench/pull/316): a host-side deadline on container waits, so one stuck run can't stall an overnight batch
+- [ClawBench#341](https://github.com/TIGER-AI-Lab/ClawBench/pull/341): the Harbor docs pin the current `harbor==0.22.0` instead of a release six versions old, and the pin is checkable
+- [ClawBench#334](https://github.com/TIGER-AI-Lab/ClawBench/pull/334): claw-eval tasks use the standard `<task>/task.json` layout
+- [ClawBench#328](https://github.com/TIGER-AI-Lab/ClawBench/pull/328): `eval/scoring.md` is the single source for how runs are scored
+- [ClawBench#314](https://github.com/TIGER-AI-Lab/ClawBench/pull/314): a bad `--judge` model no longer throws away a completed run
+<!-- MERGED-LIST:END -->
 
 ## Achievements
 
