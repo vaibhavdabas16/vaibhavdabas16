@@ -32,17 +32,23 @@ I fix bugs and build features in open-source infrastructure, mostly tooling for 
 | Project | What it is | Merged | Open |
 |---|---|---|---|
 | [TIGER-AI-Lab/ClawBench](https://github.com/TIGER-AI-Lab/ClawBench/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Benchmark for browser AI agents, from Waterloo | [7](https://github.com/TIGER-AI-Lab/ClawBench/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | [10](https://github.com/TIGER-AI-Lab/ClawBench/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
-| [lance-format/lance](https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Open lakehouse format for multimodal AI | [4](https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | [3](https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
+| [lance-format/lance](https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Open lakehouse format for multimodal AI | [6](https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | [1](https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
+| [fosrl/pangolin](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Self-hosted secure access to apps and infrastructure | [3](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | [2](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16) | SDKs for running AI models on-device | 0 | [10](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
-| [fosrl/pangolin](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Self-hosted secure access to apps and infrastructure | 0 | [5](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [ksedgwic/clboss](https://github.com/ksedgwic/clboss/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Automated manager for Core Lightning nodes | 0 | [5](https://github.com/ksedgwic/clboss/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm/pulls?q=is%3Apr+author%3Avaibhavdabas16) | AI gateway and SDK that calls 100+ LLM APIs in one format | 0 | [2](https://github.com/BerriAI/litellm/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [firecrawl/anydoc](https://github.com/firecrawl/anydoc/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Converts Office, PDF and EPUB documents to clean Markdown | 0 | [1](https://github.com/firecrawl/anydoc/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
+| [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Open-source test automation for Android, iOS, web, smart TV (Android TV, Tizen, webOS) an… | 0 | [1](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 <!-- OSS-TABLE:END -->
 
 Some merged work:
 
 <!-- MERGED-LIST:START -->
+- [lance#11472](https://github.com/lance-format/lance/pull/11472): expose migrate_to_non_reusable_field_ids in Python and Java
+- [pangolin#4177](https://github.com/fosrl/pangolin/pull/4177): keep ACME resolver settings when adding CrowdSec
+- [pangolin#4184](https://github.com/fosrl/pangolin/pull/4184): allow single data fields in HTTP body templates
+- [pangolin#4173](https://github.com/fosrl/pangolin/pull/4173): don't resend delivered events after a partial failure
+- [lance#11469](https://github.com/lance-format/lance/pull/11469): support page_token for descending table version listings
 - [lance#11466](https://github.com/lance-format/lance/pull/11466): close the persistent runner's stderr handle on cleanup
 - [clboss#397](https://github.com/ksedgwic/clboss/pull/397) (in the v0.17.4 integration branch): waiting channel candidates are investigated concurrently, so one slow case no longer delays the others and an error in one no longer drops the rest
 - [clboss#396](https://github.com/ksedgwic/clboss/pull/396) (in the v0.17.4 integration branch): a channel listing taken before a close no longer reports a false channel creation
