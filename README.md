@@ -37,8 +37,8 @@ I fix bugs and build features in open-source infrastructure, mostly tooling for 
 | [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16) | SDKs for running AI models on-device | 0 | [10](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [ksedgwic/clboss](https://github.com/ksedgwic/clboss/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Automated manager for Core Lightning nodes | 0 | [5](https://github.com/ksedgwic/clboss/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm/pulls?q=is%3Apr+author%3Avaibhavdabas16) | AI gateway and SDK that calls 100+ LLM APIs in one format | 0 | [2](https://github.com/BerriAI/litellm/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
-| [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Open-source test automation for Android, iOS, web, smart TV (Android TV, Tizen, webOS) an… | 0 | [2](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [firecrawl/anydoc](https://github.com/firecrawl/anydoc/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Converts Office, PDF and EPUB documents to clean Markdown | 0 | [1](https://github.com/firecrawl/anydoc/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
+| [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Open-source test automation for Android, iOS, web, smart TV (Android TV, Tizen, webOS) an… | 0 | [1](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 <!-- OSS-TABLE:END -->
 
 Some merged work:
