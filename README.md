@@ -33,7 +33,7 @@ I fix bugs and build features in open-source infrastructure, mostly tooling for 
 |---|---|---|---|
 | [TIGER-AI-Lab/ClawBench](https://github.com/TIGER-AI-Lab/ClawBench/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Benchmark for browser AI agents, from Waterloo | [7](https://github.com/TIGER-AI-Lab/ClawBench/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | [10](https://github.com/TIGER-AI-Lab/ClawBench/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [lance-format/lance](https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Open lakehouse format for multimodal AI | [7](https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | 0 |
-| [fosrl/pangolin](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Self-hosted secure access to apps and infrastructure | [4](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | [1](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
+| [fosrl/pangolin](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Self-hosted secure access to apps and infrastructure | [5](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | 0 |
 | [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16) | SDKs for running AI models on-device | 0 | [10](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [ksedgwic/clboss](https://github.com/ksedgwic/clboss/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Automated manager for Core Lightning nodes | 0 | [5](https://github.com/ksedgwic/clboss/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm/pulls?q=is%3Apr+author%3Avaibhavdabas16) | AI gateway and SDK that calls 100+ LLM APIs in one format | 0 | [2](https://github.com/BerriAI/litellm/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
@@ -44,6 +44,7 @@ I fix bugs and build features in open-source infrastructure, mostly tooling for 
 Some merged work:
 
 <!-- MERGED-LIST:START -->
+- [pangolin#4185](https://github.com/fosrl/pangolin/pull/4185): report invite steps as statuses instead of errors
 - [pangolin#4178](https://github.com/fosrl/pangolin/pull/4178): reset the create form and hide disabled resources
 - [lance#11628](https://github.com/lance-format/lance/pull/11628): turn on non-reusable field IDs when a dataset is created
 - [lance#11472](https://github.com/lance-format/lance/pull/11472): expose migrate_to_non_reusable_field_ids in Python and Java
