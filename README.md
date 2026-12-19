@@ -33,9 +33,9 @@ I fix bugs and build features in open-source infrastructure, mostly tooling for 
 |---|---|---|---|
 | [TIGER-AI-Lab/ClawBench](https://github.com/TIGER-AI-Lab/ClawBench/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Benchmark for browser AI agents, from Waterloo | [7](https://github.com/TIGER-AI-Lab/ClawBench/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | [10](https://github.com/TIGER-AI-Lab/ClawBench/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [lance-format/lance](https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Open lakehouse format for multimodal AI | [7](https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | 0 |
-| [fosrl/pangolin](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Self-hosted secure access to apps and infrastructure | [5](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | 0 |
+| [fosrl/pangolin](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Self-hosted secure access to apps and infrastructure | [5](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | [1](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
+| [ksedgwic/clboss](https://github.com/ksedgwic/clboss/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Automated manager for Core Lightning nodes | [4](https://github.com/ksedgwic/clboss/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | [1](https://github.com/ksedgwic/clboss/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16) | SDKs for running AI models on-device | 0 | [10](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
-| [ksedgwic/clboss](https://github.com/ksedgwic/clboss/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Automated manager for Core Lightning nodes | 0 | [5](https://github.com/ksedgwic/clboss/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm/pulls?q=is%3Apr+author%3Avaibhavdabas16) | AI gateway and SDK that calls 100+ LLM APIs in one format | 0 | [2](https://github.com/BerriAI/litellm/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [firecrawl/anydoc](https://github.com/firecrawl/anydoc/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Converts Office, PDF and EPUB documents to clean Markdown | 0 | [1](https://github.com/firecrawl/anydoc/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Open-source test automation for Android, iOS, web, smart TV (Android TV, Tizen, webOS) an… | 0 | [1](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
@@ -44,6 +44,10 @@ I fix bugs and build features in open-source infrastructure, mostly tooling for 
 Some merged work:
 
 <!-- MERGED-LIST:START -->
+- [clboss#397](https://github.com/ksedgwic/clboss/pull/397): waiting channel candidates are investigated concurrently, so one slow case no longer delays the others and an error in one no longer drops the rest
+- [clboss#396](https://github.com/ksedgwic/clboss/pull/396): a channel listing taken before a close no longer reports a false channel creation
+- [clboss#395](https://github.com/ksedgwic/clboss/pull/395): swapManager: a round identifier on the provider requests
+- [clboss#394](https://github.com/ksedgwic/clboss/pull/394): clboss-channel-sizing: per-channel figures for a peer with several channels
 - [pangolin#4185](https://github.com/fosrl/pangolin/pull/4185): report invite steps as statuses instead of errors
 - [pangolin#4178](https://github.com/fosrl/pangolin/pull/4178): reset the create form and hide disabled resources
 - [lance#11628](https://github.com/lance-format/lance/pull/11628): turn on non-reusable field IDs when a dataset is created
@@ -53,8 +57,6 @@ Some merged work:
 - [pangolin#4173](https://github.com/fosrl/pangolin/pull/4173): don't resend delivered events after a partial failure
 - [lance#11469](https://github.com/lance-format/lance/pull/11469): support page_token for descending table version listings
 - [lance#11466](https://github.com/lance-format/lance/pull/11466): close the persistent runner's stderr handle on cleanup
-- [clboss#397](https://github.com/ksedgwic/clboss/pull/397) (in the v0.17.4 integration branch): waiting channel candidates are investigated concurrently, so one slow case no longer delays the others and an error in one no longer drops the rest
-- [clboss#396](https://github.com/ksedgwic/clboss/pull/396) (in the v0.17.4 integration branch): a channel listing taken before a close no longer reports a false channel creation
 - [lance#11232](https://github.com/lance-format/lance/pull/11232): a public `disable_transaction_file` write option that saves one object write per commit, without losing large transactions
 - [lance#11250](https://github.com/lance-format/lance/pull/11250): segment-scoped vector search keeps the cached no-filter fast path, and checks partition coverage without copying row sets
 - [lance#11379](https://github.com/lance-format/lance/pull/11379): a commit that has already started is no longer cancelled when `retry_timeout` expires
