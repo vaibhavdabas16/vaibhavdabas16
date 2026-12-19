@@ -8,7 +8,9 @@
     "fosrl/pangolin": "Self-hosted secure access to apps and infrastructure",
     "firecrawl/anydoc": "Converts Office, PDF and EPUB documents to clean Markdown",
     "ksedgwic/clboss": "Automated manager for Core Lightning nodes",
-    "BerriAI/litellm": "AI gateway and SDK that calls 100+ LLM APIs in one format"
+    "BerriAI/litellm": "AI gateway and SDK that calls 100+ LLM APIs in one format",
+    "stablyai/orca": "Desktop and mobile app for running a fleet of AI coding agents",
+    "mozarkai/optics-framework": "Test automation for mobile, web, smart TV and Bluetooth devices"
   },
   "summaries": {
     "lance-format/lance#11379": "a commit that has already started is no longer cancelled when `retry_timeout` expires",
@@ -22,17 +24,20 @@
     "ksedgwic/clboss#397": "waiting channel candidates are investigated concurrently, so one slow case no longer delays the others and an error in one no longer drops the rest",
     "TIGER-AI-Lab/ClawBench#341": "the Harbor docs pin the current `harbor==0.22.0` instead of a release six versions old, and the pin is checkable",
     "TIGER-AI-Lab/ClawBench#334": "claw-eval tasks use the standard `<task>/task.json` layout",
-    "TIGER-AI-Lab/ClawBench#328": "`eval/scoring.md` is the single source for how runs are scored"
+    "TIGER-AI-Lab/ClawBench#328": "`eval/scoring.md` is the single source for how runs are scored",
+    "stablyai/orca#73978": "Catch2 test locations such as `math.cpp(9)` are now clickable in the terminal on Windows and open at the right line",
+    "ksedgwic/clboss#395": "answers from a swap provider are matched to the request they belong to, so a late one is dropped instead of misapplied",
+    "ksedgwic/clboss#394": "the channel sizing tool works out figures for each channel when a peer has several, instead of repeating the peer's totals",
+    "fosrl/pangolin#4185": "opening an invite link reports normal steps, such as needing to log in first, as statuses instead of errors",
+    "fosrl/pangolin#4178": "the share link form no longer shows the previous resource when reopened, and leaves out disabled resources",
+    "fosrl/pangolin#4177": "adding CrowdSec to an existing install keeps your certificate settings, such as a DNS challenge or custom email",
+    "fosrl/pangolin#4184": "log streaming templates can insert a single field, which Discord webhooks need",
+    "fosrl/pangolin#4173": "log streaming no longer resends events that were already delivered when part of a batch fails",
+    "lance-format/lance#11628": "new datasets can be created so that a dropped column's field ID is never reused",
+    "lance-format/lance#11472": "Python and Java can migrate a dataset so that field IDs are never reused, which only Rust could do before",
+    "lance-format/lance#11469": "table version history can be paged newest first",
+    "lance-format/lance#11466": "the compatibility test runner closes its log file, so cleanup no longer fails on Windows"
   },
-  "pending": {
-    "ksedgwic/clboss#396": {
-      "note": "in the v0.17.4 integration branch",
-      "since": "2026-11-27"
-    },
-    "ksedgwic/clboss#397": {
-      "note": "in the v0.17.4 integration branch",
-      "since": "2026-11-28"
-    }
-  },
+  "pending": {},
   "hide": []
 }
