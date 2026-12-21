@@ -31,11 +31,11 @@ I fix bugs and build features in open-source infrastructure, mostly tooling for 
 <!-- OSS-TABLE:START -->
 | Project | What it is | Merged | Open |
 |---|---|---|---|
+| [stablyai/orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Desktop and mobile app for running a fleet of AI coding agents | [8](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | 0 |
 | [TIGER-AI-Lab/ClawBench](https://github.com/TIGER-AI-Lab/ClawBench/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Benchmark for browser AI agents, from Waterloo | [7](https://github.com/TIGER-AI-Lab/ClawBench/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | [10](https://github.com/TIGER-AI-Lab/ClawBench/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [lance-format/lance](https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Open lakehouse format for multimodal AI | [7](https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | 0 |
 | [fosrl/pangolin](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Self-hosted secure access to apps and infrastructure | [5](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | [1](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [ksedgwic/clboss](https://github.com/ksedgwic/clboss/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Automated manager for Core Lightning nodes | [4](https://github.com/ksedgwic/clboss/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | [1](https://github.com/ksedgwic/clboss/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
-| [stablyai/orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Desktop and mobile app for running a fleet of AI coding agents | [3](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | 0 |
 | [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16) | SDKs for running AI models on-device | 0 | [10](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm/pulls?q=is%3Apr+author%3Avaibhavdabas16) | AI gateway and SDK that calls 100+ LLM APIs in one format | 0 | [2](https://github.com/BerriAI/litellm/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [firecrawl/anydoc](https://github.com/firecrawl/anydoc/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Converts Office, PDF and EPUB documents to clean Markdown | 0 | [1](https://github.com/firecrawl/anydoc/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
@@ -45,6 +45,11 @@ I fix bugs and build features in open-source infrastructure, mostly tooling for 
 Some merged work:
 
 <!-- MERGED-LIST:START -->
+- [orca#75792](https://github.com/stablyai/orca/pull/75792): open typed one-word host:port addresses like devbox:3000
+- [orca#75798](https://github.com/stablyai/orca/pull/75798): link Windows verbatim paths (\\?\C:\...) that Rust tools print
+- [orca#75304](https://github.com/stablyai/orca/pull/75304): read backslash-escaped quotes in orca exec commands
+- [orca#75196](https://github.com/stablyai/orca/pull/75196): open Python tracemalloc lineno frames at their line
+- [orca#74995](https://github.com/stablyai/orca/pull/74995): open Nim stack trace and instantiation locations at their line
 - [orca#74481](https://github.com/stablyai/orca/pull/74481): link cscript errors printed as path(line, column) Source: message
 - [orca#74330](https://github.com/stablyai/orca/pull/74330): open Qt Test failure locations printed as Loc: [path(line)]
 - [orca#73978](https://github.com/stablyai/orca/pull/73978): Catch2 test locations such as `math.cpp(9)` are now clickable in the terminal on Windows and open at the right line
