@@ -31,12 +31,12 @@ I fix bugs and build features in open-source infrastructure, mostly tooling for 
 <!-- OSS-TABLE:START -->
 | Project | What it is | Merged | Open |
 |---|---|---|---|
+| [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16) | SDKs for running AI models on-device | [8](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | [2](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [stablyai/orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Desktop and mobile app for running a fleet of AI coding agents | [8](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | 0 |
 | [TIGER-AI-Lab/ClawBench](https://github.com/TIGER-AI-Lab/ClawBench/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Benchmark for browser AI agents, from Waterloo | [7](https://github.com/TIGER-AI-Lab/ClawBench/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | [10](https://github.com/TIGER-AI-Lab/ClawBench/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [lance-format/lance](https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Open lakehouse format for multimodal AI | [7](https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | 0 |
 | [fosrl/pangolin](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Self-hosted secure access to apps and infrastructure | [5](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | [1](https://github.com/fosrl/pangolin/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [ksedgwic/clboss](https://github.com/ksedgwic/clboss/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Automated manager for Core Lightning nodes | [4](https://github.com/ksedgwic/clboss/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | [1](https://github.com/ksedgwic/clboss/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
-| [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16) | SDKs for running AI models on-device | 0 | [10](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm/pulls?q=is%3Apr+author%3Avaibhavdabas16) | AI gateway and SDK that calls 100+ LLM APIs in one format | 0 | [2](https://github.com/BerriAI/litellm/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [firecrawl/anydoc](https://github.com/firecrawl/anydoc/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Converts Office, PDF and EPUB documents to clean Markdown | 0 | [1](https://github.com/firecrawl/anydoc/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [mozarkai/optics-framework](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Test automation for mobile, web, smart TV and Bluetooth devices | 0 | [1](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
@@ -45,6 +45,14 @@ I fix bugs and build features in open-source infrastructure, mostly tooling for 
 Some merged work:
 
 <!-- MERGED-LIST:START -->
+- [runanywhere-sdks#1340](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1340): fail CppDesktopKit when RAC_PLUGIN_API_VERSION cannot be parsed (#878)
+- [runanywhere-sdks#1339](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1339): fail on a missing scan root and scan Kotlin modules + Electron (#861, #860)
+- [runanywhere-sdks#1337](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1337): report secure-set close failures (#903)
+- [runanywhere-sdks#1336](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1336): count separators toward the RAG chunk budget (#1130)
+- [runanywhere-sdks#1338](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1338): roll back posixListDirectory on strdup failure (#866)
+- [runanywhere-sdks#1335](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1335): report options-adapter allocation failures as out-of-memory (#1207)
+- [runanywhere-sdks#1334](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1334): extract every call from a multi-element tool_calls array (#1116)
+- [runanywhere-sdks#1333](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1333): break the JNI device-state / device-manager lock-order inversion (#1080)
 - [orca#75792](https://github.com/stablyai/orca/pull/75792): open typed one-word host:port addresses like devbox:3000
 - [orca#75798](https://github.com/stablyai/orca/pull/75798): link Windows verbatim paths (\\?\C:\...) that Rust tools print
 - [orca#75304](https://github.com/stablyai/orca/pull/75304): read backslash-escaped quotes in orca exec commands
