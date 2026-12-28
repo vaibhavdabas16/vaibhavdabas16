@@ -31,7 +31,7 @@ I fix bugs and build features in open-source infrastructure, mostly tooling for 
 <!-- OSS-TABLE:START -->
 | Project | What it is | Merged | Open |
 |---|---|---|---|
-| [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16) | SDKs for running AI models on-device | [8](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | [2](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
+| [RunanywhereAI/runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16) | SDKs for running AI models on-device | [9](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | [1](https://github.com/RunanywhereAI/runanywhere-sdks/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [stablyai/orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Desktop and mobile app for running a fleet of AI coding agents | [8](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | 0 |
 | [TIGER-AI-Lab/ClawBench](https://github.com/TIGER-AI-Lab/ClawBench/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Benchmark for browser AI agents, from Waterloo | [7](https://github.com/TIGER-AI-Lab/ClawBench/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | [10](https://github.com/TIGER-AI-Lab/ClawBench/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Aopen) |
 | [lance-format/lance](https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3Avaibhavdabas16) | Open lakehouse format for multimodal AI | [7](https://github.com/lance-format/lance/pulls?q=is%3Apr+author%3Avaibhavdabas16+is%3Amerged) | 0 |
@@ -45,6 +45,7 @@ I fix bugs and build features in open-source infrastructure, mostly tooling for 
 Some merged work:
 
 <!-- MERGED-LIST:START -->
+- [runanywhere-sdks#1332](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1332): check NewGlobalRef and clear pending exceptions in nativeRegisterCallback (#1108)
 - [runanywhere-sdks#1340](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1340): fail CppDesktopKit when RAC_PLUGIN_API_VERSION cannot be parsed (#878)
 - [runanywhere-sdks#1339](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1339): fail on a missing scan root and scan Kotlin modules + Electron (#861, #860)
 - [runanywhere-sdks#1337](https://github.com/RunanywhereAI/runanywhere-sdks/pull/1337): report secure-set close failures (#903)
